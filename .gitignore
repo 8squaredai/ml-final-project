@@ -1,0 +1,19 @@
+# Downloaded and generated data (notebook 01 downloads and rebuilds it)
+data/raw/
+data/processed/
+
+# Per-person predictions and model files
+results/test_predictions.csv
+results/*.pkl
+
+# Python and notebooks
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS/editor files
+.DS_Store
+.idea/
+.vscode/

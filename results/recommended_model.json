@@ -1,0 +1,13 @@
+{
+  "recommended_system": "B1_mean_correction",
+  "verify_band": [
+    0.34000847506442167,
+    0.6599915249355783
+  ],
+  "shift_added_to_self_reported_bmi": 0.806529479322797,
+  "error_sd": 2.1397534187494265,
+  "verify_band_self_reported_bmi": [
+    28.310950621569166,
+    30.07599041978524
+  ]
+}

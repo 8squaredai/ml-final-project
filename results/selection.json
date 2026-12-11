@@ -1,0 +1,56 @@
+{
+  "chosen_system": "linear|a_core",
+  "rule": "simplest usable model/input set within 0.5 pp of the best cross-validated error",
+  "simplicity_order": {
+    "inputs_first": [
+      "a_core",
+      "b_core_ses",
+      "c_core_hist",
+      "c2_core_ses_hist",
+      "c3_full_history_devonly",
+      "d_core_race"
+    ],
+    "then_models": [
+      "linear",
+      "ridge",
+      "logistic",
+      "boosting_reg",
+      "boosting_clf"
+    ]
+  },
+  "best_cv_error_any_system": 0.06635747413485552,
+  "best_cv_system": "boosting_clf|d_core_race",
+  "chosen_cv_error": 0.0688547984302533,
+  "candidates_within_tolerance": [
+    "linear|a_core",
+    "ridge|a_core",
+    "logistic|a_core",
+    "boosting_reg|a_core",
+    "boosting_clf|a_core",
+    "linear|b_core_ses",
+    "ridge|b_core_ses",
+    "logistic|b_core_ses",
+    "boosting_reg|b_core_ses",
+    "boosting_clf|b_core_ses",
+    "linear|c_core_hist",
+    "ridge|c_core_hist",
+    "logistic|c_core_hist",
+    "boosting_reg|c_core_hist",
+    "boosting_clf|c_core_hist",
+    "linear|c2_core_ses_hist",
+    "ridge|c2_core_ses_hist",
+    "logistic|c2_core_ses_hist",
+    "boosting_reg|c2_core_ses_hist",
+    "boosting_clf|c2_core_ses_hist"
+  ],
+  "verify_band": [
+    0.32901735467278564,
+    0.6709826453272143
+  ],
+  "verify_band_budget": 0.1,
+  "b1_cv_error": 0.07218456415745035,
+  "cv_gain_chosen_vs_b1": 0.04612850082372323,
+  "best_usable_system": "boosting_reg|b_core_ses",
+  "best_usable_cv_error": 0.06718991556665478,
+  "cv_gain_best_usable_vs_b1": 0.06919275123558476
+}

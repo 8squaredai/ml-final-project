@@ -1,0 +1,15 @@
+{
+  "chosen_system": "linear|a_core",
+  "test_error": {
+    "B0_trust_self_report": 0.08663488410323854,
+    "B1_mean_correction": 0.0729903008384021,
+    "linear|a_core": 0.07348347854676969
+  },
+  "best_baseline": "B1_mean_correction",
+  "relative_gain_vs_best_baseline": -0.00675675675675679,
+  "kill_rule_threshold": 0.1,
+  "recommended_system": "B1_mean_correction",
+  "kill_rule_passed": false,
+  "n_dev": 8409,
+  "n_test": 6083
+}

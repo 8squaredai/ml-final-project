@@ -1,0 +1,5 @@
+comparison,weights,wrong_a,wrong_b,only_a_wrong,only_b_wrong,difference,ci_low,ci_high,n_clusters
+B0_trust_self_report vs B1_mean_correction,none,527,444,169,86,0.013644583264836432,0.008585952129241098,0.018241729833434195,30
+B0_trust_self_report vs B1_mean_correction,survey weights,527,444,169,86,0.011630805565695457,0.006001622821168086,0.01752571052824486,30
+linear|a_core vs B1_mean_correction,none,447,444,85,82,0.0004931777083675842,-0.00427057062762755,0.004850599770434068,30
+linear|a_core vs B1_mean_correction,survey weights,447,444,85,82,0.0027255194792692033,-0.0026647278687828508,0.008022588339798848,30
